@@ -7,8 +7,9 @@ const Rootlayout = () => {
   return (
     <>
     <Header />
+ 
   <Outlet/>
-  {/* <Footer /> */}
+  <Footer />
     </>
   )
 }
