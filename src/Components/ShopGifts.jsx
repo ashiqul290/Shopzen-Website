@@ -116,7 +116,7 @@ const ShopGifts = () => {
       </div>
       <div className="bg-white border border-gray-200 shadow-md px-2 py-5 w-90 h-113 rounded-lg overflow-hidden mt-4">
         <h2 className="text-2xl font-bold mb-2">Get your game on</h2>
-        <div className="  py-4 px-3">
+        <div className="  py-4 px-3 cursor-pointer">
           <img className="h-75" src={imgShopgaming} alt="" />
         </div>
         <div className=" mt-1">
@@ -163,6 +163,7 @@ const ShopGifts = () => {
         </div>
       </div>
      </div>
+     
      <div className="flex gap-4 mt-[-290px]">
         <div className="bg-white border border-gray-200 shadow-md px-2 py-5 w-90 h-113 rounded-lg overflow-hidden mt-4">
         <h2 className="text-2xl font-bold mb-2">Shop gifts by category</h2>
@@ -236,7 +237,7 @@ const ShopGifts = () => {
       </div>
       <div className="bg-white border border-gray-200 shadow-md px-2 py-5 w-90 h-113 rounded-lg overflow-hidden mt-4">
         <h2 className="text-2xl font-bold mb-2">Shop holiday gift guides</h2>
-        <div className="  py-4 px-3">
+        <div className="  py-4 px-3 cursor-pointer">
           <img className="h-75" src={GiftguidesIMg} alt="" />
         </div>
         <div className=" mt-1">

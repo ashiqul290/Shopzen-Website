@@ -37,7 +37,7 @@ const Header = () => {
                 type="search"
                 placeholder="Search...."
               />
-              <button className="border hover:shadow-[0_0_5px] hover:shadow-black/50   border-gray-500 py-3 px-4 rounded-r-xl duration-500  text-white focus:shadow-[0_0_5px] focus:shadow-pink-300 focus:border-pink-300">
+              <button className="border hover:shadow-[0_0_5px] hover:shadow-black/50   border-gray-500 py-3 px-4 rounded-r-xl duration-500  text-white focus:shadow-[0_0_5px] focus:shadow-pink-300 focus:bg-pink-300 focus:text-black focus:border-pink-300">
                 <FaSearch className="text-[18px]" />
               </button>
             </div>
