@@ -539,7 +539,7 @@ const Footer = () => {
       </ul>
       <div>
         <p className="text-slate-900 text-sm">
-          © ReadymadeUI. All rights reserved.
+          © ShopZen. All rights reserved.
         </p>
       </div>
     </div>
